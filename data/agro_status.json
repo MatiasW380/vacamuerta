@@ -22,37 +22,37 @@
     "soybeans": [
      "Soybeans",
      "($/mt)",
-     202
+     203
     ],
     "soybean_oil": [
      "Soybean oil",
      "($/mt)",
-     202
+     203
     ],
     "soybean_meal": [
      "Soybean meal",
      "($/mt)",
-     202
+     203
     ],
     "maize": [
      "Maize",
      "($/mt)",
-     202
+     203
     ],
     "wheat": [
      "Wheat, US HRW",
      "($/mt)",
-     202
+     203
     ],
     "sunflower_oil": [
      "Sunflower oil",
      "($/mt)",
-     202
+     203
     ],
     "beef": [
      "Beef **",
      "($/kg)",
-     202
+     203
     ]
    }
   }
