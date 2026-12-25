@@ -647,15 +647,11 @@
    "url": "https://www.bcra.gob.ar/en/central-bank-api-catalog/"
   },
   "latest": {
-   "date": "2026-12-22",
-   "ars_per_usd": 1628.0
+   "date": "2026-12-24",
+   "ars_per_usd": 1630.0
   },
   "yoy_pct": 12.2,
   "daily": [
-   {
-    "date": "2025-12-23",
-    "ars_per_usd": 1451.0
-   },
    {
     "date": "2025-12-26",
     "ars_per_usd": 1452.5
@@ -1607,6 +1603,14 @@
    {
     "date": "2026-12-22",
     "ars_per_usd": 1628.0
+   },
+   {
+    "date": "2026-12-23",
+    "ars_per_usd": 1629.0
+   },
+   {
+    "date": "2026-12-24",
+    "ars_per_usd": 1630.0
    }
   ]
  },
@@ -2005,30 +2009,6 @@
     ],
     "summary": "Aprobar los Cuadros Tarifarios de Transición a aplicar por Gasoducto Gasandes Argentina Sociedad Anónima incluidos en el Anexo N.° IF-2026-83733502-APN-UDYE#ENREGE que forma parte de la presente.",
     "similar": 2
-   },
-   {
-    "id": "346397",
-    "date": "2026-08-26",
-    "agency": "MINISTERIO DE ECONOMÍA",
-    "title": "Resolución 1381/2026 RESOL-2026-1381-APN-MEC",
-    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346397/20260826",
-    "topics": [
-     "RIGI",
-     "Hidrocarburos",
-     "Gas natural",
-     "Petróleo"
-    ],
-    "summary": "Apruébase la solicitud de adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI), enmarcado en el Sector “petróleo y gas”, Subsector “construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento”, y el plan de i…",
-    "rigi": {
-     "excerpt": "Apruébase la solicitud de adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI), enmarcado en el Sector “petróleo y gas”, Subsector “construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento”, y el plan de inversión presentado por Compañía Mega SA Sucursal Dedicada (CMSD), (CUIT 30-71932893-4), titular del Proyecto Único denominado “Ampliación Mega”, cuyo objeto consiste en la ampliación del proyecto preexistente no adherido al RIGI de Compañía Mega SA (“Complejo Industrial MEGA”) a fin de incrementar en mil quinientas (1.500) toneladas diarias, la capacidad de producción de Líqui",
-     "project": "Ampliación Mega",
-     "company": "Compañía Mega SA Sucursal Dedicada (CMSD)",
-     "usd_million": 365.4,
-     "sector": "Petróleo y gas",
-     "subsector": "construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento",
-     "area": null,
-     "v": 3
-    }
    }
   ],
   "raw_items": [
@@ -2483,30 +2463,6 @@
      "Petróleo"
     ],
     "summary": "Aprobar los Cuadros Tarifarios de Transición a aplicar por Refinería del Norte Sociedad Anónima incluidos en el Anexo N.° IF-2026-83733600-APN-UDYE#ENREGE que forma parte de la presente."
-   },
-   {
-    "id": "346397",
-    "date": "2026-08-26",
-    "agency": "MINISTERIO DE ECONOMÍA",
-    "title": "Resolución 1381/2026 RESOL-2026-1381-APN-MEC",
-    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346397/20260826",
-    "topics": [
-     "RIGI",
-     "Hidrocarburos",
-     "Gas natural",
-     "Petróleo"
-    ],
-    "summary": "Apruébase la solicitud de adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI), enmarcado en el Sector “petróleo y gas”, Subsector “construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento”, y el plan de i…",
-    "rigi": {
-     "excerpt": "Apruébase la solicitud de adhesión al Régimen de Incentivo para Grandes Inversiones (RIGI), enmarcado en el Sector “petróleo y gas”, Subsector “construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento”, y el plan de inversión presentado por Compañía Mega SA Sucursal Dedicada (CMSD), (CUIT 30-71932893-4), titular del Proyecto Único denominado “Ampliación Mega”, cuyo objeto consiste en la ampliación del proyecto preexistente no adherido al RIGI de Compañía Mega SA (“Complejo Industrial MEGA”) a fin de incrementar en mil quinientas (1.500) toneladas diarias, la capacidad de producción de Líqui",
-     "project": "Ampliación Mega",
-     "company": "Compañía Mega SA Sucursal Dedicada (CMSD)",
-     "usd_million": 365.4,
-     "sector": "Petróleo y gas",
-     "subsector": "construcción de plantas de tratamiento, plantas de separación de líquidos de gas natural, oleoductos, gasoductos y poliductos e instalaciones de almacenamiento",
-     "area": null,
-     "v": 3
-    }
    }
   ],
   "rejected_ids": [
@@ -2965,6 +2921,8 @@
    "350769",
    "350770",
    "350771",
+   "352035",
+   "352054",
    "352110",
    "352122",
    "352129",
@@ -2991,11 +2949,49 @@
    "352271",
    "352285",
    "352287",
-   "352288"
+   "352288",
+   "352350",
+   "352351"
   ]
  },
  "news": {
   "items": [
+   {
+    "source": "Infobae",
+    "title": "Produce casi el doble en tres años: la Argentina volvió a romper un récord mensual de producción de petróleo en noviembre",
+    "url": "https://www.infobae.com/economia/2026/12/25/produce-casi-el-doble-en-tres-anos-la-argentina-volvio-a-romper-un-record-mensual-de-produccion-de-petroleo-en-noviembre/",
+    "published": "2026-12-25T03:35Z"
+   },
+   {
+    "source": "Infobae",
+    "title": "El buffer de YPF: cómo sigue el amortiguador que mantiene fijo el precio de la nafta",
+    "url": "https://www.infobae.com/economia/2026/12/25/el-buffer-de-ypf-como-sigue-el-amortiguador-que-mantiene-fijo-el-precio-de-la-nafta/",
+    "published": "2026-12-25T03:34Z"
+   },
+   {
+    "source": "EconoJournal",
+    "title": "Cómo se protegen los parques solares en Mendoza, una de las zonas del mundo más propensas al granizo",
+    "url": "https://econojournal.com.ar/renovables-te/como-se-protegen-los-parques-solares-en-mendoza-una-de-las-zonas-mas-propensas-al-granizo/",
+    "published": "2026-12-24T21:00Z"
+   },
+   {
+    "source": "Infobae",
+    "title": "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 pesos que recibió se volvió viral",
+    "url": "https://www.infobae.com/economia/2026/12/24/saco-dinero-de-un-cajero-automatico-en-neuquen-y-el-insolito-billete-de-20000-pesos-que-recibio-se-volvio-viral/",
+    "published": "2026-12-24T15:12Z"
+   },
+   {
+    "source": "Infobae",
+    "title": "Nuevo RIGI para minería de cobre: solicitaron el ingreso al régimen del proyecto Taca Taca con una inversión de USD 5.600 millones",
+    "url": "https://www.infobae.com/economia/2026/12/23/nuevo-rigi-para-mineria-de-cobre-solicitaron-el-ingreso-al-regimen-del-proyecto-taca-taca-con-una-inversion-de-usd-5600-millones/",
+    "published": "2026-12-23T21:49Z"
+   },
+   {
+    "source": "EconoJournal",
+    "title": "El norte argentino sufrió más de 100 colapsos de tensión en cinco años: cuáles son las causas y por qué la situación puede agravarse",
+    "url": "https://econojournal.com.ar/energia/el-norte-argentino-sufrio-mas-de-100-colapsos-de-tension-en-cinco-anos/",
+    "published": "2026-12-23T20:00Z"
+   },
    {
     "source": "Ámbito",
     "title": "YPF, Shell y Pluspetrol presentaron un RIGI por u$s23.068 millones para producir petróleo en Vaca Muerta",
@@ -3022,21 +3018,9 @@
    },
    {
     "source": "EconoJournal",
-    "title": "Crisis de Los Bronces: El presidente de Chile le pidió la renuncia al presidente de la estatal ENAP por integrar la defensa del CEO de Anglo American",
+    "title": "Crisis de Los Bronces: el presidente de Chile le pidió la renuncia al presidente de la estatal ENAP por integrar la defensa del CEO de Anglo American",
     "url": "https://econojournal.com.ar/internacionales/crisis-de-los-bronces-el-presidente-de-chile-le-pidio-la-renuncia-al-presidente-de-la-estatal-enap-por-integrar-la-defensa-del-ceo-de-anglo-american/",
     "published": "2026-12-23T12:16Z"
-   },
-   {
-    "source": "Infobae",
-    "title": "Cómo funcionará el plan de almacenamiento de energía con baterías que busca evitar cortes de luz en el AMBA",
-    "url": "https://www.infobae.com/economia/2026/12/18/como-funcionara-el-plan-de-almacenamiento-de-energia-con-baterias-que-busca-evitar-cortes-de-luz-en-el-amba/",
-    "published": "2026-12-22T23:36Z"
-   },
-   {
-    "source": "Infobae",
-    "title": "Vaca Muerta: YPF y Shell presentaron un RIGI por USD 23.000 millones para explotar petróleo no convencional",
-    "url": "https://www.infobae.com/economia/2026/12/22/vaca-muerta-ypf-y-shell-presentaron-un-rigi-por-usd-23000-millones-para-explotar-petroleo-no-convencional/",
-    "published": "2026-12-22T22:27Z"
    },
    {
     "source": "EconoJournal",
@@ -3067,18 +3051,6 @@
     "title": "Cómo llega Neuquén al 2027: PBI, pobreza y el saldo en infraestructura para llegar al «Fórmula 1» con Vaca Muerta",
     "url": "https://econojournal.com.ar/enclave/como-llega-neuquen-al-2027-pobreza-pbi-y-infraestructura-vaca-muerta/",
     "published": "2026-12-21T21:21Z"
-   },
-   {
-    "source": "EconoJournal",
-    "title": "Para evitar sobrecargas y cortes en el sistema eléctrico, desde marzo no se podrán importar aires acondicionados de baja eficiencia",
-    "url": "https://econojournal.com.ar/energia/para-evitar-sobrecargas-y-cortes-en-el-sistema-electrico-desde-marzo-no-se-podran-importar-aires-acondicionados-de-baja-eficiencia/",
-    "published": "2026-12-21T14:19Z"
-   },
-   {
-    "source": "EconoJournal",
-    "title": "Vista Energy obtuvo el RIGI para Bandurria Norte, un proyecto de US$ 5.800 millones en Vaca Muerta",
-    "url": "https://econojournal.com.ar/oilgas/vista-energy-obtuvo-el-rigi-para-bandurria-norte/",
-    "published": "2026-12-21T13:10Z"
    },
    {
     "source": "Ámbito",
@@ -3127,12 +3099,6 @@
     "title": "La nafta aumentó casi el doble que el petróleo: qué explica la brecha de precios de combustibles",
     "url": "https://www.ambito.com/energia/la-nafta-aumento-casi-el-doble-que-el-petroleo-que-explica-la-brecha-precios-combustibles-n6355191",
     "published": "2026-12-12T17:08Z"
-   },
-   {
-    "source": "Ámbito",
-    "title": "Argentina, país petrolero: un millón de barriles y nuevo puesto en el ranking global de productores",
-    "url": "https://www.ambito.com/energia/argentina-pais-petrolero-un-millon-barriles-y-nuevo-puesto-el-ranking-global-productores-n6355176",
-    "published": "2026-12-12T17:05Z"
    }
   ]
  },
@@ -5473,8 +5439,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 658
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2025,
@@ -5484,7 +5449,7 @@
     "petroleo:Midstream": 1597,
     "petroleo:Upstream": 783,
     "petroleo:Fertilizantes": 0,
-    "mineria": 1494.3,
+    "mineria": 1493,
     "mineria:Cobre": 440,
     "mineria:Litio": 948,
     "mineria:Oro y Plata": 105,
@@ -5493,8 +5458,7 @@
     "infra": 92,
     "infra:Puerto": 92,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 4267
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2026,
@@ -5513,8 +5477,7 @@
     "infra": 74,
     "infra:Puerto": 74,
     "tecnologia": 10,
-    "tecnologia:tecnologia": 10,
-    "total": 8794
+    "tecnologia:tecnologia": 10
    },
    {
     "year": 2027,
@@ -5533,8 +5496,7 @@
     "infra": 64,
     "infra:Puerto": 64,
     "tecnologia": 129,
-    "tecnologia:tecnologia": 129,
-    "total": 14629
+    "tecnologia:tecnologia": 129
    },
    {
     "year": 2028,
@@ -5553,8 +5515,7 @@
     "infra": 24,
     "infra:Puerto": 24,
     "tecnologia": 282,
-    "tecnologia:tecnologia": 282,
-    "total": 18280
+    "tecnologia:tecnologia": 282
    },
    {
     "year": 2029,
@@ -5573,8 +5534,7 @@
     "infra": 21,
     "infra:Puerto": 21,
     "tecnologia": 684,
-    "tecnologia:tecnologia": 684,
-    "total": 15382
+    "tecnologia:tecnologia": 684
    },
    {
     "year": 2030,
@@ -5593,8 +5553,7 @@
     "infra": 2,
     "infra:Puerto": 2,
     "tecnologia": 238,
-    "tecnologia:tecnologia": 238,
-    "total": 10614
+    "tecnologia:tecnologia": 238
    },
    {
     "year": 2031,
@@ -5613,8 +5572,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 6408
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2032,
@@ -5622,7 +5580,7 @@
     "energia:Energía Eléctrica": 0,
     "petroleo": 3678,
     "petroleo:Midstream": 743,
-    "petroleo:Upstream": 3678,
+    "petroleo:Upstream": 2934,
     "petroleo:Fertilizantes": 0,
     "mineria": 606,
     "mineria:Cobre": 201,
@@ -5633,8 +5591,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 4280
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2033,
@@ -5653,8 +5610,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 3303
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2034,
@@ -5673,8 +5629,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 3483
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2035,
@@ -5693,8 +5648,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 3067
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2036,
@@ -5713,8 +5667,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 3071
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2037,
@@ -5733,8 +5686,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2844
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2038,
@@ -5753,8 +5705,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2750
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2039,
@@ -5793,8 +5744,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 3304
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2041,
@@ -5813,8 +5763,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2725
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2042,
@@ -5833,8 +5782,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2144
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2043,
@@ -5853,8 +5801,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2463
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2044,
@@ -5873,8 +5820,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2327
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2045,
@@ -5893,8 +5839,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2197
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2046,
@@ -5913,8 +5858,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 1983
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2047,
@@ -5933,8 +5877,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 2018
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2048,
@@ -5953,8 +5896,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 1741
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2049,
@@ -5964,7 +5906,7 @@
     "petroleo:Midstream": 58,
     "petroleo:Upstream": 1398,
     "petroleo:Fertilizantes": 0,
-    "mineria": 43,
+    "mineria": 44,
     "mineria:Cobre": 37,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -5973,8 +5915,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 1500
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2050,
@@ -5993,8 +5934,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 1260
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2051,
@@ -6004,7 +5944,7 @@
     "petroleo:Midstream": 0,
     "petroleo:Upstream": 133,
     "petroleo:Fertilizantes": 0,
-    "mineria": 7,
+    "mineria": 8,
     "mineria:Cobre": 1,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -6013,8 +5953,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 141
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2052,
@@ -6024,7 +5963,7 @@
     "petroleo:Midstream": 0,
     "petroleo:Upstream": 133,
     "petroleo:Fertilizantes": 0,
-    "mineria": 7,
+    "mineria": 8,
     "mineria:Cobre": 1,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -6033,8 +5972,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 141
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2053,
@@ -6044,7 +5982,7 @@
     "petroleo:Midstream": 0,
     "petroleo:Upstream": 133,
     "petroleo:Fertilizantes": 0,
-    "mineria": 58,
+    "mineria": 59,
     "mineria:Cobre": 52,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -6053,8 +5991,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 191
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2054,
@@ -6064,7 +6001,7 @@
     "petroleo:Midstream": 0,
     "petroleo:Upstream": 156,
     "petroleo:Fertilizantes": 0,
-    "mineria": 58,
+    "mineria": 59,
     "mineria:Cobre": 52,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -6073,8 +6010,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 191
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2055,
@@ -6084,7 +6020,7 @@
     "petroleo:Midstream": 0,
     "petroleo:Upstream": 133,
     "petroleo:Fertilizantes": 0,
-    "mineria": 57,
+    "mineria": 58,
     "mineria:Cobre": 51,
     "mineria:Litio": 0,
     "mineria:Oro y Plata": 7,
@@ -6093,8 +6029,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 191
+    "tecnologia:tecnologia": 0
    },
    {
     "year": 2056,
@@ -6113,8 +6048,7 @@
     "infra": 0,
     "infra:Puerto": 0,
     "tecnologia": 0,
-    "tecnologia:tecnologia": 0,
-    "total": 228
+    "tecnologia:tecnologia": 0
    }
   ]
  },
@@ -13183,45 +13117,45 @@
    "balance": 1616.6
   }
  },
- "generated_at": "2026-12-23T19:05Z",
+ "generated_at": "2026-12-25T18:48Z",
  "status": {
   "fracking": {
    "ok": false,
-   "error": "ConnectTimeout: HTTPConnectionPool(host='datos.energia.gob.ar', port=80): Max retries exceeded with url: /api/3/action/package_show?id=datos-de-fractura-de-pozos-adjunto-iv (Caused by ConnectTimeoutError(<HTTPConnection(host='datos.energia.gob.ar', port=80) at 0x7f7c3ab5ecf0>, 'Connection to datos.energia.gob.ar timed out. (connect timeout=90)'))",
+   "error": "ConnectTimeout: HTTPConnectionPool(host='datos.energia.gob.ar', port=80): Max retries exceeded with url: /api/3/action/package_show?id=datos-de-fractura-de-pozos-adjunto-iv (Caused by ConnectTimeoutError(<HTTPConnection(host='datos.energia.gob.ar', port=80) at 0x7fdf87e36cf0>, 'Connection to datos.energia.gob.ar timed out. (connect timeout=90)'))",
    "diag": {},
-   "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPConnectionPool(host='datos.energia.gob.ar', port=80): Max retries exceeded with url: /api/3/action/package_show?id=datos-de-fractura-de-pozos-adjunto-iv (Caused by ConnectTimeoutError(<HTTPConnection(host='datos.energia.gob.ar', port=80) at 0x7f7c3ab5ecf0>, 'Connection to datos.energia.gob.ar timed out. (connect timeout=90)'))\n"
+   "trace": "^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPConnectionPool(host='datos.energia.gob.ar', port=80): Max retries exceeded with url: /api/3/action/package_show?id=datos-de-fractura-de-pozos-adjunto-iv (Caused by ConnectTimeoutError(<HTTPConnection(host='datos.energia.gob.ar', port=80) at 0x7fdf87e36cf0>, 'Connection to datos.energia.gob.ar timed out. (connect timeout=90)'))\n"
   },
   "fx": {
    "ok": true,
-   "at": "2026-12-23T18:55Z",
+   "at": "2026-12-25T18:38Z",
    "diag": {
     "pages": 1
    }
   },
   "oil_price": {
    "ok": true,
-   "at": "2026-12-23T18:55Z",
+   "at": "2026-12-25T18:38Z",
    "diag": {}
   },
   "regulations": {
    "ok": true,
-   "at": "2026-12-23T18:56Z",
+   "at": "2026-12-25T18:38Z",
    "diag": {
     "pages": 6,
     "page_errors": 0,
-    "links": 629,
-    "candidates": 42,
-    "kept": 3,
-    "details_failed": 12
+    "links": 600,
+    "candidates": 4,
+    "kept": 0,
+    "details_failed": 0
    }
   },
   "news": {
    "ok": true,
-   "at": "2026-12-23T18:56Z",
+   "at": "2026-12-25T18:39Z",
    "diag": {
     "feeds": {
      "EconoJournal": "ok 10 de https://econojournal.com.ar/feed/",
-     "Infobae": "ok 2 de https://www.infobae.com/arc/outboundfeeds/rss/category/economia/",
+     "Infobae": "ok 4 de https://www.infobae.com/arc/outboundfeeds/rss/category/economia/",
      "Ámbito": "ok 11 de https://www.ambito.com/rss/pages/energia.xml"
     }
    }
@@ -13246,12 +13180,12 @@
   },
   "rigi_portal": {
    "ok": true,
-   "at": "2026-12-23T19:03Z",
+   "at": "2026-12-25T18:46Z",
    "diag": {
-    "html_len": 96249,
+    "html_len": 95130,
     "context": "-thin\">&nbsp;</span><span class=\"fw-semibold fs-1\">M</span></dd></div><div class=\"d-grid\"><dt class=\"last\">Empleos <span class=\"fw-medium br-sm br-xs\">(directos e indirectos)</span></dt><dd class=\"fs-1 fw-bold text-arg-verdin js-total-puestos-trabajo\">0</dd></div></dl></div><div class=\"col-md-12 m-y-2\"><h3 class=\"h4 font-sans-serif p-b-1 border-bottom\">Sectores</h3><dl class=\"dl-proyectos-sector\"><div class=\"d-grid\"><dt class=\"last\">Energía eléctrica</dt><dd class=\"fs-1 fw-bold\"><i class=\"icono-arg-torre-electrica m-r-05\"></i> <span class=\"m-t-1 js-total-energia-electrica\">0</span></dd></div><div class=\"d-grid\"><dt class=\"last\">Petróleo y gas</dt><dd class=\"fs-1 fw-bold\"><i class=\"icono-arg-petroleo-y-gas m-r-05\"></i> <span class=\"m-t-1 js-total-petroleo-y-gas\">0</span></dd></div><div class=\"d-grid\"><dt class=\"last\">Minería</dt><dd class=\"fs-1 fw-bold\"><i class=\"icono-arg-mineria m-r-05\"></i> <span class=\"m-t-1 js-total-mineria\">0</span></dd></div><div class=\"d-grid\"><dt class=\"last\">Siderurgia</dt><dd class=\"fs-1 fw-bold\"><i class=\"icono-arg-siderurgia m-r-05\"></i> <span class=\"m-t-1 js-total-siderurgia\">0</span></dd></div><div class=\"d-grid\"><dt class=\"last\">Infraestructura</dt><",
     "inline_scripts": [
-     "jQuery.extend(Drupal.settings, {\"basePath\":\"\\/\",\"pathPrefix\":\"\",\"setHasJsCookie\":0,\"ajaxPageState\":{\"theme\":\"argentinagobar_theme\",\"theme_token\":\"WsDRYJLEgqxuhkXrhwYlMnxHyHqY7Msv2_M-Dynl0g0\",\"js\":{\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_search\\/js\\/solr_search.js\":1,\"profiles\\/argentinagobar\\/themes\\/contrib\\/bootstrap\\/js\\/bootstrap.js\":1,\"\\/profiles\\/argentinagobar\\/libraries\\/jquery.jquery-371\\/jquery-3.7.1.min.js\":1,\"0\":1,\"\\/profiles\\/argentinagobar\\/libraries\\/jquery.jquery-migrate\\/jquery-migrate-3.5.2.min.js\":1,\"misc\\/jquery-extend-3.4.0.js\":1,\"misc\\/jquery-html-prefilter-3.5.0-backport.js\":1,\"misc\\/jquery.once.js\":1,\"misc\\/drupal.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/jquery_update\\/js\\/jquery_browser.js\":1,\"misc\\/form-single-submit.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_areas\\/js\\/colorFondoGrupoAtajos.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_tramites\\/js\\/resize_media.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_usuarios\\/js\\/limpiarCampo.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/entityreference\\/js\\/entityreference.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_infoleg\\/js\\/infoleg_normativa.js\":1,\"public:\\/\\/languages\\/es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/mdBlank.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/galeria.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/jquery.touchSwipe.min.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/jgm_subastas\\/js\\/aabe.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_webform\\/js\\/button.js\":1,\"profiles\\/a",
+     "jQuery.extend(Drupal.settings, {\"basePath\":\"\\/\",\"pathPrefix\":\"\",\"setHasJsCookie\":0,\"ajaxPageState\":{\"theme\":\"argentinagobar_theme\",\"theme_token\":\"pQA4zlwtLSgHPyhLMWJSuVB8TjNFufMsXuP_dnuj3FI\",\"js\":{\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_search\\/js\\/solr_search.js\":1,\"profiles\\/argentinagobar\\/themes\\/contrib\\/bootstrap\\/js\\/bootstrap.js\":1,\"\\/profiles\\/argentinagobar\\/libraries\\/jquery.jquery-371\\/jquery-3.7.1.min.js\":1,\"0\":1,\"\\/profiles\\/argentinagobar\\/libraries\\/jquery.jquery-migrate\\/jquery-migrate-3.5.2.min.js\":1,\"misc\\/jquery-extend-3.4.0.js\":1,\"misc\\/jquery-html-prefilter-3.5.0-backport.js\":1,\"misc\\/jquery.once.js\":1,\"misc\\/drupal.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/jquery_update\\/js\\/jquery_browser.js\":1,\"misc\\/form-single-submit.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_areas\\/js\\/colorFondoGrupoAtajos.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_tramites\\/js\\/resize_media.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_usuarios\\/js\\/limpiarCampo.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/entityreference\\/js\\/entityreference.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_infoleg\\/js\\/infoleg_normativa.js\":1,\"public:\\/\\/languages\\/es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/mdBlank.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/galeria.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/drupar_filtros\\/js\\/jquery.touchSwipe.min.js\":1,\"profiles\\/argentinagobar\\/modules\\/contrib\\/jgm_subastas\\/js\\/aabe.js\":1,\"profiles\\/argentinagobar\\/modules\\/argentinagobar\\/argentinagobar_webform\\/js\\/button.js\":1,\"profiles\\/a",
      "const jsonContainer = document.getElementById('raw-data-json');\n  const jsonText = (jsonContainer.textContent || jsonContainer.innerText).trim();\n  const rawData = JSON.parse(jsonText);\n\n  const extractVal = (val) => (typeof val === 'object' && val !== null) ? (val.total || 0) : (val || 0);\n  const formatNum = (num) => Number(num || 0).toLocaleString('es-AR');\n\n  const getSeriesData = (key) => rawData.map(d => ({ \n    x: new Date(d.year).getTime(), \n    y: extractVal(d[key]) \n  }));\n\n  const seriesData = [\n    { key: 'energia', name: 'Energía Eléctrica', data: getSeriesData('energia') },\n    { key: 'petroleo', name: 'Petróleo y Gas', data: getSeriesData('petroleo') },\n    { key: 'mineria', name: 'Minería', data: getSeriesData('mineria') },\n    { key: 'siderurgia', name: 'Siderurgia', data: getSeriesData('siderurgia') },\n    { key: 'infra', name: 'Infraestructura', data: getSeriesData('infra') },\n    { key: 'tecnologia', name: 'Tecnología', data: getSeriesData('tecnologia') }\n  ];\n\n  var optionsMain = {\n    series: seriesData,\n    colors: ['#C2185B', '#B9CE39', '#6A1B99', '#4FBB73', '#F79D00','#843511'],\n    chart: {\n      id: 'chartBarMain',\n      type: 'bar',\n      height: 450,\n      stacked: true,\n      toolbar: { show: false }\n    },\n    grid: {\n      padding: {\n        right: 35,\n        left: 15\n      }\n    },\n    dataLabels: { enabled: false },\n    plotOptions: {\n      bar: {\n        dataLabels: {\n          total: {\n            enabled: true,\n            style: {\n              fontSize: '13px',\n              fontWeight: 900\n            },\n            formatter: function (val, opts) {\n              if (!val) return '';\n\n              // Validar si la columna está dentro del rango visible actual del zoom/brush\n              if (opts && opts.w && opts.w.globals) {\n  ",
      "headStyle(\"rigi-cms-fix\", `.container:has(#mapa-portal){padding-left:0 !important;padding-right:0 !important;width:100% !important;}`);\nheadStyle('rigi__999d6df5647d2df27fe7', `.poncho-map{--pm-color-primary: var(--arg-escarapela);--pm-color-base: #eaeaea;--pm-slider-background: var(--arg-azul);--pm-slider-border-color: color-mix(in srgb, #626161 40%, white);--pm-slider-border-width: 2px;--pm-scrollbar-handle: #eaeaea;--pm-scrollbar-background: rgb(0, 0, 0, 0.15);--pm-hover-background: var(--arg-secundario);--pm-hover-color: white;--pm-active-color: #343232;--pm-active-visited-color: violet;--pm-active-background: var(--pm-color-primary);--color: var(--arg-escarapela);--pm-loader-spinner-background: var(--arg-amarillo);--pm-loader-background: var(--arg-azul);--pm-loader-spinner-color: var(--arg-primary-700)}details{--details-border-color: var(--arg-primary-300)}.details-container{--container-border-color: var(--arg-primary-500)}.poncho-map .marker--active:focus,.poncho-map .marker--active{fill:#000 !important;fill-opacity:0 !important}.color-primary{color:var(--color)}.poncho-map .pm-content a{color:var(--arg-escarapela)}.totals-overview{display:grid;gap:15px 15px;grid-template-areas:\"area-a area-b area-c\";grid-template-columns:27% 1fr 27%}.a,.b,.c{display:flex;flex-direction:column-reverse;align-self:self-start}.a{grid-area:area-a}.b{grid-area:area-b}.c{grid-area:area-c}.a .key,.b .key,.c .key,.a .value,.b .value,.c .value{margin:0}.a .key,.b .key,.c .key{font-size:.95rem}.value{grid-area:value}.a .value,.b .value,.c .value{font-size:1.35rem;line-height:2rem;display:flex;align-items:baseline}.c .value .small,.b .value .small,.c .value .small{font-size:1rem}.details-data dt{float:left;margin-right:.25rem}.details-data dt::after{content:\":\";font-weight:400}.details-data "
     ],
@@ -13302,8 +13236,7 @@
       "sub": {
        "tecnologia": 0
       }
-     },
-     "total": 658
+     }
     }
    }
   },
@@ -13321,7 +13254,7 @@
   },
   "trade_balance": {
    "ok": true,
-   "at": "2026-12-23T19:05Z",
+   "at": "2026-12-25T18:48Z",
    "diag": {
     "tried": {
      "74.2_IECE_0_T_35": [
